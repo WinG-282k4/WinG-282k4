@@ -82,6 +82,6 @@ Building scalable backend systems, real-time multiplayer experiences, and 2D web
 <div align="center">
 
 <img height="165" src="https://github-stats-extended.vercel.app/api?username=WinG-282k4&show_icons=true&hide_rank=true&hide_border=true&theme=transparent&title_color=58A6FF&icon_color=58A6FF&text_color=8B949E" alt="Thanh's GitHub Stats" />
-<img height="165" src="https://github-stats-extended.vercel.app/api/top-langs/?username=WinG-282k4&layout=compact&hide=jupyter%20notebook&hide_border=true&theme=transparent&title_color=58A6FF&text_color=8B949E" alt="Top Languages" />
+<img height="165" src="https://github-stats-extended.vercel.app/api/top-langs/?username=WinG-282k4&layout=compact&hide=jupyter%20notebook,html&hide_border=true&theme=transparent&title_color=58A6FF&text_color=8B949E" alt="Top Languages" />
 
 </div>
