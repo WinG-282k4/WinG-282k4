@@ -16,9 +16,13 @@ Building scalable backend systems, real-time multiplayer experiences, and 2D web
 
 ### 💡 About Me
 
+<img align="right" width="180" src="./assets/welcome.gif" alt="Welcome" />
+
 - 🎓 **Education:** Bachelor of Engineering in Information Technology — DUT *(GPA: 3.37/4.0)*
 - ⚙️ **Focus:** Solid foundation in Java & OOP, specializing in **Backend Architecture** and **Web Game Development** *(with additional exploration in Computer Vision)*.
 - 🌐 **Experience:** Built scalable systems including real-time chat applications, WebSocket multiplayer games, and performance-optimized 2D browser games.
+
+<br clear="right" />
 
 ---
 
@@ -83,5 +87,15 @@ Building scalable backend systems, real-time multiplayer experiences, and 2D web
 
 <img height="165" src="https://github-stats-extended.vercel.app/api?username=WinG-282k4&show_icons=true&hide_rank=true&hide_border=true&theme=transparent&title_color=58A6FF&icon_color=58A6FF&text_color=8B949E" alt="Thanh's GitHub Stats" />
 <img height="165" src="https://github-stats-extended.vercel.app/api/top-langs/?username=WinG-282k4&layout=compact&hide=jupyter%20notebook,html&hide_border=true&theme=transparent&title_color=58A6FF&text_color=8B949E" alt="Top Languages" />
+
+</div>
+
+---
+
+<div align="center">
+
+<img width="240" src="./assets/outro.gif" alt="Thanks for visiting" />
+
+*Thanks for stopping by!* ✨
 
 </div>
