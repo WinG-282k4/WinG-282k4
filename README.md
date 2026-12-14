@@ -14,15 +14,11 @@ Building scalable backend systems, real-time multiplayer experiences, and 2D web
 
 ---
 
-### 💡 About Me
-
-<img align="right" width="180" src="./assets/welcome.gif" alt="Welcome" />
+### 💡 About Me <img src="./assets/welcome.gif" width="40" align="absmiddle" alt="Welcome" />
 
 - 🎓 **Education:** Bachelor of Engineering in Information Technology — DUT *(GPA: 3.37/4.0)*
 - ⚙️ **Focus:** Solid foundation in Java & OOP, specializing in **Backend Architecture** and **Web Game Development** *(with additional exploration in Computer Vision)*.
 - 🌐 **Experience:** Built scalable systems including real-time chat applications, WebSocket multiplayer games, and performance-optimized 2D browser games.
-
-<br clear="right" />
 
 ---
 
